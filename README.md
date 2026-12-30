@@ -1,6 +1,6 @@
 # MuniQuant26
 
-My strategy for the online qualifier of the Munich Quant Championship 2026/27. I study AI/ML and had almost no finance background before this, so I learned most of this along the way. Everything here is simulated trading on synthetic data, no real money.
+My strategy for the online qualifier of the Munich Quant Championship 2026/27. I had almost no finance background before this, so I learned most of this along the way. Everything here is simulated trading on synthetic data, no real money.
 
 The basic idea is to let a bot trade as long as I have a rule that passed my tests. If it doesn't work in the live session, I turn the bot off and trade by hand.
 
