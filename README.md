@@ -4,8 +4,11 @@ My strategy for the online qualifier of the Munich Quant Championship 2026/27. I
 
 The basic idea is to let a bot trade as long as I have a rule that passed my tests. If it doesn't work in the live session, I turn the bot off and trade by hand.
 
+My team finished 236th out of 333 ranked teams with 560.36 points. The top 32 went to the final, so we didn't make it.
+
 ## What's in here
 
+- `results.md`: the results of all 12 challenges we played
 - `analysis_12-19.html`: all the calculations for the 12-19 challenge. GitHub only shows the code, so download it and open it in a browser.
 - `file/find_rule.py`: searches the price and news history for rules
 - `file/bot.py`: trades the rule during the live session
@@ -35,7 +38,7 @@ If I don't find any rule in the 60 minutes, I trade by hand from the start.
 
 ## Results
 
-These are four of the challenges, picked because they show the different cases:
+These are four of the challenges, picked because they show the different cases. The full list is in [results.md](results.md).
 
 | Challenge | How I traded | Return | Sharpe | Trades |
 |---|---|---:|---:|---:|

@@ -20,3 +20,11 @@ These are the 12 challenges my team played in the online qualifier. The numbers 
 The returns add up to +6.44%, the average Sharpe is 0.37, and there were 398 trades in total. Every challenge started again with 1,000,000 USD of simulated money, so the sum is not a compounded return.
 
 We did not play 12-29 and 12-30. The final score uses the best 11 challenges.
+
+## Final ranking
+
+| Place | Points | Average Sharpe |
+|---|---:|---:|
+| 236 of 333 | 560.36 | 0.37 |
+
+Each challenge gives 0 to 100 points, so 560.36 is about 51 points per counted challenge. The top 32 teams went to the final.
